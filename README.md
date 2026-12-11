@@ -4,7 +4,8 @@ Fcubes is a twisty puzzle simulator built on the model representation and puzzle
 
 Fcubes is more than a simulator for operating existing puzzles. It provides a complete workflow for drawing, creating, editing, saving, and exporting twisty puzzle models.
 
-<img width="1920" height="48" alt="image" src="https://github.com/user-attachments/assets/2f16ea23-d06a-48eb-afb0-47f1cd02e8d0" />
+<img width="1920" height="911" alt="image" src="https://github.com/user-attachments/assets/cbd221f9-fa2c-488d-9c11-20103d2e0047" />
+
 
 
 ## Features
