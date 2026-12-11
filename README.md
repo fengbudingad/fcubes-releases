@@ -6,6 +6,7 @@ Fcubes is more than a simulator for operating existing puzzles. It provides a co
 
 <img width="1920" height="911" alt="image" src="https://github.com/user-attachments/assets/cbd221f9-fa2c-488d-9c11-20103d2e0047" />
 
+<img width="1920" height="911" alt="image" src="https://github.com/user-attachments/assets/3bfe2f80-ad25-4fd3-a8f3-01a4d72bcfb0" />
 
 
 ## Features
