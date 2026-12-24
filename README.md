@@ -40,18 +40,14 @@ This makes Fcubes a twisty puzzle simulator, model editor, and puzzle creation s
 - Continuous curved cutting for supported models, extending the original polyline-cut approach used by pCubes
 - Automatic in-app update checking and installation
   
-## Relationship to pCubes
+## Acknowledgments
 
-pCubes provides a large collection of shape-modifying puzzle definitions, cutting methods, turning axes, and special mechanisms. It is an important reference for the Fcubes model library.
-
-TwistyVision has also provided important references for parts of Fcubes geometry, cutting research, and model visualization.
-
-We are grateful to the authors and maintainers of pCubes and TwistyVision for their contributions to twisty puzzle simulation, geometric research, and model creation.
-
-Fcubes converts and adapts relevant models for its runtime while using a unified model format to manage geometry, turns, collision constraints, stickers, initial states, and source information.
-
-Some models are functional reconstructions based on photographs, videos, museum records, or public forum discussions. Their parameters depend on the public references available for each model.
-
+1. Thanks to **pCubes** for providing a vast collection of non-standard twisty puzzle definitions, categorization schemes, cutting methods, turning axis rules, and special mechanisms, which served as one of the key references for the Fcubes model library: http://twistypuzzles.com/forum/viewtopic.php?p=359489#p359489
+2. Thanks to **TwistyVision**, whose functionality inspired and formed the basis for our 3D Drawing entry: https://www.brandonenright.net/twistyvision.html
+3. Thanks to **AxisDrawer**, a very practical axis-system solver tool that we integrated into Fcubes: https://github.com/T4r4sB/AxisDrawer
+4. Thanks to **pamo's online simulator**; we drew inspiration from its swipe-indicator feature and several interesting puzzles featured in its collection: https://pamo-cube-simulator.ai.studio/
+5. Thanks to all the puzzle designers for creating such amazing twisty puzzles. If there are any errors or omissions in author credits, please let me know or contact yinlongliad@gmail.com.
+   
 ## Puzzle Library and Updates
 
 Fcubes currently reproduces most of the puzzles in the pCubes library. It also includes many puzzles that were missing from the original library, along with recently created and recently updated models.
@@ -106,17 +102,16 @@ Fcubes 主要面向异型魔方、复杂切割魔方、平面魔方和带有特�
 - 支持曲线切割，为部分模型提供连续曲线切面
 - 软件内自动检查、下载和安装更新
 
-## 与 pCubes 的关系
+## 致谢
+（1）感谢pCubes提供了大量异型魔方定义、分类方式、切割方式、转轴规则和特殊机构，是Fcubes模型库的重要参考来源之一：http://twistypuzzles.com/forum/viewtopic.php?p=359489#p359489
 
-pCubes 提供了大量异型魔方定义、切割方式、转轴规则和特殊机构，是 Fcubes 模型库的重要参考来源之一。
+（2）感谢TwistyVision这个网站，基于这个网站功能我们开发了立体绘图的入口：https://www.brandonenright.net/twistyvision.html 
 
-TwistyVision 为 Fcubes 的部分几何表达、切割研究和模型可视化功能提供了重要参考。
+（3）感谢AxisDrawer这个工具，它是一个非常实用的轴系求解工具，我们将它整合进了Fcubes里面：https://github.com/T4r4sB/AxisDrawer
 
-我们感谢 pCubes 和 TwistyVision 的作者与维护者，为异型魔方模拟、几何研究和模型创作提供了重要基础。
+（4）感谢pamo的在线模拟器，我们参考了它的划动指示功能和里面收录的一些有趣的魔方：https://pamo-cube-simulator.ai.studio/
 
-Fcubes 对相关模型进行格式转换、运行适配和交互扩展，并使用统一的模型格式管理几何、转动、阻挡、贴纸、初始状态和来源信息。
-
-部分模型来自照片、视频、博物馆资料或公开讨论帖的功能重建。它们用于模拟和研究，具体参数取决于可获得的公开资料。
+（5）感谢魔方的设计者们提供各种令人惊叹的魔方，如果魔方的作者署名有错误或者遗漏，请向我反馈，或者联系yinlongliad@gmail.com
 
 ## 魔方库与持续更新
 
