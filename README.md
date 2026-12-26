@@ -4,9 +4,11 @@ Fcubes is a twisty puzzle simulator built on the model representation and puzzle
 
 Fcubes is more than a simulator for operating existing puzzles. It provides a complete workflow for drawing, creating, editing, saving, and exporting twisty puzzle models.
 
-<img width="1920" height="911" alt="image" src="https://github.com/user-attachments/assets/cbd221f9-fa2c-488d-9c11-20103d2e0047" />
+<img width="1920" height="1009" alt="image" src="https://github.com/user-attachments/assets/31b610de-dc56-4b22-a2b0-ba62b58768c5" />
 
-<img width="1920" height="911" alt="image" src="https://github.com/user-attachments/assets/3bfe2f80-ad25-4fd3-a8f3-01a4d72bcfb0" />
+
+<img width="1920" height="1009" alt="image" src="https://github.com/user-attachments/assets/72050766-3fa6-45e4-8a0d-c0b6ab4ebf97" />
+
 
 
 ## Features
@@ -24,7 +26,8 @@ Fcubes supports the full process of creating a puzzle model:
 5. Save and export the model, then continue using or editing it on another device.
 
 This makes Fcubes a twisty puzzle simulator, model editor, and puzzle creation studio in one application.
-<img width="1920" height="911" alt="image" src="https://github.com/user-attachments/assets/f7598b61-950b-412b-be00-eac77ec8ce54" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b19f57cf-2ea0-42c7-b573-e7d949cd77dd" />
+
 
 
 ### Main features
@@ -65,7 +68,8 @@ yinlongliad@gmail.com
 Fcubes uses Chinese as the default interface language.
 
 You can switch to English in `Settings → Interface Language`.
-<img width="1897" height="901" alt="image" src="https://github.com/user-attachments/assets/1ed6ebf9-b68c-4f8e-a798-802b411b07cd" />
+<img width="1895" height="994" alt="image" src="https://github.com/user-attachments/assets/1001101a-f884-44ee-822e-2eafdd51dfb8" />
+
 
 # Fcubes
 
